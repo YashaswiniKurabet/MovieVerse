@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CineReserve.Application/1.0.0": {
+        "dependencies": {
+          "CineReserve.Domain": "1.0.0",
+          "CineReserve.Shared": "1.0.0"
+        },
+        "runtime": {
+          "CineReserve.Application.dll": {}
+        }
+      },
+      "CineReserve.Domain/1.0.0": {
+        "runtime": {
+          "CineReserve.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "CineReserve.Shared/1.0.0": {
+        "runtime": {
+          "CineReserve.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CineReserve.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CineReserve.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CineReserve.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

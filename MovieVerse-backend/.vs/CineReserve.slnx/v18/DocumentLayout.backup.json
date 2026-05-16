@@ -1,0 +1,649 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kurab\\source\\repos\\CineReserve\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB5AA80C-3E22-4804-8EC4-0F839BEED203}|CineReserveWebAPI\\CineReserveWebAPI.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereservewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB5AA80C-3E22-4804-8EC4-0F839BEED203}|CineReserveWebAPI\\CineReserveWebAPI.csproj|solutionrelative:cinereservewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB5AA80C-3E22-4804-8EC4-0F839BEED203}|CineReserveWebAPI\\CineReserveWebAPI.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereservewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EB5AA80C-3E22-4804-8EC4-0F839BEED203}|CineReserveWebAPI\\CineReserveWebAPI.csproj|solutionrelative:cinereservewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB5AA80C-3E22-4804-8EC4-0F839BEED203}|CineReserveWebAPI\\CineReserveWebAPI.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereservewebapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB5AA80C-3E22-4804-8EC4-0F839BEED203}|CineReserveWebAPI\\CineReserveWebAPI.csproj|solutionrelative:cinereservewebapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.infrastructure\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|solutionrelative:cinereserve.infrastructure\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\interfaces\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\interfaces\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\dtos\\movie\\movieresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\dtos\\movie\\movieresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|solutionrelative:cinereserve.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Migrations\\20260516055527_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CineReserve.Infrastructure\\Migrations\\20260516055527_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB5AA80C-3E22-4804-8EC4-0F839BEED203}|CineReserveWebAPI\\CineReserveWebAPI.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereservewebapi\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB5AA80C-3E22-4804-8EC4-0F839BEED203}|CineReserveWebAPI\\CineReserveWebAPI.csproj|solutionrelative:cinereservewebapi\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB5AA80C-3E22-4804-8EC4-0F839BEED203}|CineReserveWebAPI\\CineReserveWebAPI.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereservewebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB5AA80C-3E22-4804-8EC4-0F839BEED203}|CineReserveWebAPI\\CineReserveWebAPI.csproj|solutionrelative:cinereservewebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.infrastructure\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|solutionrelative:cinereserve.infrastructure\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.infrastructure\\services\\showtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|solutionrelative:cinereserve.infrastructure\\services\\showtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|solutionrelative:cinereserve.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.infrastructure\\security\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|solutionrelative:cinereserve.infrastructure\\security\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.infrastructure\\cinereserve.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|solutionrelative:cinereserve.infrastructure\\cinereserve.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\dtos\\showtime\\createshowtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\dtos\\showtime\\createshowtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\dtos\\movie\\createmoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\dtos\\movie\\createmoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\interfaces\\ishowtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\interfaces\\ishowtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\interfaces\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\interfaces\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\interfaces\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\interfaces\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\dtos\\booking\\bookingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\dtos\\booking\\bookingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\dtos\\booking\\seatselectiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\dtos\\booking\\seatselectiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\dtos\\booking\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\dtos\\booking\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.domain\\entities\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|solutionrelative:cinereserve.domain\\entities\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.domain\\entities\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|solutionrelative:cinereserve.domain\\entities\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|solutionrelative:cinereserve.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.domain\\entities\\ticketdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|solutionrelative:cinereserve.domain\\entities\\ticketdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|solutionrelative:cinereserve.domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.domain\\entities\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|solutionrelative:cinereserve.domain\\entities\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB580BC-2A81-478B-8ED5-4D87D3E07EF1}|CineReserve.Shared\\CineReserve.Shared.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EB580BC-2A81-478B-8ED5-4D87D3E07EF1}|CineReserve.Shared\\CineReserve.Shared.csproj|solutionrelative:cinereserve.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517862FE-8430-425D-9F8B-5E60B5CD9AC1}|CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj|solutionrelative:cinereserve.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47B3164-1DC6-4835-AC89-B5234D534593}|CineReserve.Application\\CineReserve.Application.csproj|solutionrelative:cinereserve.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|c:\\users\\kurab\\source\\repos\\cinereserve\\cinereserve.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE7F3038-D880-4A5A-9D83-0B96422EDA58}|CineReserve.Domain\\CineReserve.Domain.csproj|solutionrelative:cinereserve.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserveWebAPI\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "CineReserveWebAPI\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserveWebAPI\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "CineReserveWebAPI\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:39:31.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMovieService.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Interfaces\\IMovieService.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\Interfaces\\IMovieService.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Interfaces\\IMovieService.cs",
+              "RelativeToolTip": "CineReserve.Application\\Interfaces\\IMovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:07:49.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Services\\MovieService.cs",
+              "RelativeDocumentMoniker": "CineReserve.Infrastructure\\Services\\MovieService.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Services\\MovieService.cs",
+              "RelativeToolTip": "CineReserve.Infrastructure\\Services\\MovieService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:33:42.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260516055527_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Migrations\\20260516055527_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CineReserve.Infrastructure\\Migrations\\20260516055527_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Migrations\\20260516055527_InitialCreate.cs",
+              "RelativeToolTip": "CineReserve.Infrastructure\\Migrations\\20260516055527_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:55:29.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CineReserve.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CineReserve.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwBkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:23:48.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserveWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CineReserveWebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserveWebAPI\\Program.cs",
+              "RelativeToolTip": "CineReserveWebAPI\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:28:29.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "CineReserve.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:30:18.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "CineReserve.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:21:47.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserveWebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "CineReserveWebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserveWebAPI\\appsettings.json",
+              "RelativeToolTip": "CineReserveWebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T05:40:17.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MovieResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Movie\\MovieResponseDto.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\DTOs\\Movie\\MovieResponseDto.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Movie\\MovieResponseDto.cs",
+              "RelativeToolTip": "CineReserve.Application\\DTOs\\Movie\\MovieResponseDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T06:11:40.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserveWebAPI\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "CineReserveWebAPI\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserveWebAPI\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "CineReserveWebAPI\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA+wCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:38:53.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserveWebAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CineReserveWebAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserveWebAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CineReserveWebAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:38:20.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "CineReserve.Infrastructure\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Services\\AuthService.cs",
+              "RelativeToolTip": "CineReserve.Infrastructure\\Services\\AuthService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:24:48.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ShowtimeService.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Services\\ShowtimeService.cs",
+              "RelativeDocumentMoniker": "CineReserve.Infrastructure\\Services\\ShowtimeService.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Services\\ShowtimeService.cs",
+              "RelativeToolTip": "CineReserve.Infrastructure\\Services\\ShowtimeService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA8wCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:34:04.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "CineReserve.Infrastructure\\Services\\BookingService.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Services\\BookingService.cs",
+              "RelativeToolTip": "CineReserve.Infrastructure\\Services\\BookingService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:25:24.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Security\\JwtService.cs",
+              "RelativeDocumentMoniker": "CineReserve.Infrastructure\\Security\\JwtService.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Security\\JwtService.cs",
+              "RelativeToolTip": "CineReserve.Infrastructure\\Security\\JwtService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:24:19.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CineReserve.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj",
+              "RelativeToolTip": "CineReserve.Infrastructure\\CineReserve.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-16T05:21:11.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateShowtimeDto.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Showtime\\CreateShowtimeDto.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\DTOs\\Showtime\\CreateShowtimeDto.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Showtime\\CreateShowtimeDto.cs",
+              "RelativeToolTip": "CineReserve.Application\\DTOs\\Showtime\\CreateShowtimeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:16:04.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateMovieDto.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Movie\\CreateMovieDto.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\DTOs\\Movie\\CreateMovieDto.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Movie\\CreateMovieDto.cs",
+              "RelativeToolTip": "CineReserve.Application\\DTOs\\Movie\\CreateMovieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:15:14.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IShowtimeService.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Interfaces\\IShowtimeService.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\Interfaces\\IShowtimeService.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Interfaces\\IShowtimeService.cs",
+              "RelativeToolTip": "CineReserve.Application\\Interfaces\\IShowtimeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:08:39.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Interfaces\\IBookingService.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\Interfaces\\IBookingService.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Interfaces\\IBookingService.cs",
+              "RelativeToolTip": "CineReserve.Application\\Interfaces\\IBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:06:09.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "CineReserve.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:05:30.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Interfaces\\IJwtService.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\Interfaces\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Interfaces\\IJwtService.cs",
+              "RelativeToolTip": "CineReserve.Application\\Interfaces\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:04:49.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BookingResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Booking\\BookingResponseDto.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\DTOs\\Booking\\BookingResponseDto.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Booking\\BookingResponseDto.cs",
+              "RelativeToolTip": "CineReserve.Application\\DTOs\\Booking\\BookingResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:30:57.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SeatSelectionDto.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Booking\\SeatSelectionDto.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\DTOs\\Booking\\SeatSelectionDto.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Booking\\SeatSelectionDto.cs",
+              "RelativeToolTip": "CineReserve.Application\\DTOs\\Booking\\SeatSelectionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:27:23.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "CineReserve.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:21:10.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateBookingDto.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Booking\\CreateBookingDto.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\DTOs\\Booking\\CreateBookingDto.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\DTOs\\Booking\\CreateBookingDto.cs",
+              "RelativeToolTip": "CineReserve.Application\\DTOs\\Booking\\CreateBookingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:20:42.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "CineReserve.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "CineReserve.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:05:00.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TicketDetail.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\TicketDetail.cs",
+              "RelativeDocumentMoniker": "CineReserve.Domain\\Entities\\TicketDetail.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\TicketDetail.cs",
+              "RelativeToolTip": "CineReserve.Domain\\Entities\\TicketDetail.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:00:04.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\Booking.cs",
+              "RelativeDocumentMoniker": "CineReserve.Domain\\Entities\\Booking.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\Booking.cs",
+              "RelativeToolTip": "CineReserve.Domain\\Entities\\Booking.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:59:42.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\Seat.cs",
+              "RelativeDocumentMoniker": "CineReserve.Domain\\Entities\\Seat.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\Seat.cs",
+              "RelativeToolTip": "CineReserve.Domain\\Entities\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:58:47.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Showtime.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\Showtime.cs",
+              "RelativeDocumentMoniker": "CineReserve.Domain\\Entities\\Showtime.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\Showtime.cs",
+              "RelativeToolTip": "CineReserve.Domain\\Entities\\Showtime.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAzwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:57:47.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\Movie.cs",
+              "RelativeDocumentMoniker": "CineReserve.Domain\\Entities\\Movie.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Entities\\Movie.cs",
+              "RelativeToolTip": "CineReserve.Domain\\Entities\\Movie.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:57:16.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Shared\\Class1.cs",
+              "RelativeDocumentMoniker": "CineReserve.Shared\\Class1.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Shared\\Class1.cs",
+              "RelativeToolTip": "CineReserve.Shared\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:47:43.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "CineReserve.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "CineReserve.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:46:06.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "CineReserve.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Application\\Class1.cs",
+              "RelativeToolTip": "CineReserve.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:45:16.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "CineReserve.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\kurab\\source\\repos\\CineReserve\\CineReserve.Domain\\Class1.cs",
+              "RelativeToolTip": "CineReserve.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:44:49.597Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

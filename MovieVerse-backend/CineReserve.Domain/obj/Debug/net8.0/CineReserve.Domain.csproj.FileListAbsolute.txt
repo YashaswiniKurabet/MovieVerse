@@ -1,0 +1,11 @@
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\bin\Debug\net8.0\CineReserve.Domain.deps.json
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\bin\Debug\net8.0\CineReserve.Domain.dll
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\bin\Debug\net8.0\CineReserve.Domain.pdb
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\obj\Debug\net8.0\CineReserve.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\obj\Debug\net8.0\CineReserve.Domain.AssemblyInfoInputs.cache
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\obj\Debug\net8.0\CineReserve.Domain.AssemblyInfo.cs
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\obj\Debug\net8.0\CineReserve.Domain.csproj.CoreCompileInputs.cache
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\obj\Debug\net8.0\CineReserve.Domain.dll
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\obj\Debug\net8.0\refint\CineReserve.Domain.dll
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\obj\Debug\net8.0\CineReserve.Domain.pdb
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Domain\obj\Debug\net8.0\ref\CineReserve.Domain.dll

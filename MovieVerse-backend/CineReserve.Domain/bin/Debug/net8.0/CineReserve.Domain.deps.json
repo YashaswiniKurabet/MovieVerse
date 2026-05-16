@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CineReserve.Domain/1.0.0": {
+        "runtime": {
+          "CineReserve.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CineReserve.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

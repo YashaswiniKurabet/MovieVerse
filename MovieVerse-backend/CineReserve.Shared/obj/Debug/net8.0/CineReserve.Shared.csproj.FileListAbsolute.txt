@@ -1,0 +1,11 @@
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\bin\Debug\net8.0\CineReserve.Shared.deps.json
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\bin\Debug\net8.0\CineReserve.Shared.dll
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\bin\Debug\net8.0\CineReserve.Shared.pdb
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\obj\Debug\net8.0\CineReserve.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\obj\Debug\net8.0\CineReserve.Shared.AssemblyInfoInputs.cache
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\obj\Debug\net8.0\CineReserve.Shared.AssemblyInfo.cs
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\obj\Debug\net8.0\CineReserve.Shared.csproj.CoreCompileInputs.cache
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\obj\Debug\net8.0\CineReserve.Shared.dll
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\obj\Debug\net8.0\refint\CineReserve.Shared.dll
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\obj\Debug\net8.0\CineReserve.Shared.pdb
+C:\Users\kurab\source\repos\CineReserve\CineReserve.Shared\obj\Debug\net8.0\ref\CineReserve.Shared.dll
